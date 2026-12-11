@@ -12,7 +12,7 @@ edits. What's actually useful is the intersection of those with what upstream
 
 ## Features
 
-Verified end-to-end against nightly `0.12.513`:
+Verified end-to-end against nightly `0.12.542`:
 
 | # | `LSP` operation | Advertised | Result |
 | --- | --- | --- | --- |
@@ -47,8 +47,8 @@ release and caches it.
 ## Notes
 
 - **Supported platforms** — prebuilt binaries cover Linux (x86_64 gnu/musl, aarch64,
-  armv7), macOS (Apple Silicon), and Windows (x86_64, aarch64). On Intel macOS or an
-  offline machine, build from source instead (needs Rust ≥ 1.96):
+  armv7), macOS (Apple Silicon, Intel), and Windows (x86_64, aarch64). On any other
+  platform or an offline machine, build from source instead (needs Rust ≥ 1.100):
   ```bash
   git clone --recursive https://github.com/expki/agent-hendrix.git
   ./agent-hendrix/webgpu-lsp/scripts/build-server.sh

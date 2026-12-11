@@ -46,7 +46,7 @@ CACHE_DIR="${CLAUDE_PLUGIN_DATA:-${XDG_CACHE_HOME:-$HOME/.cache}/wgsl-analyzer-l
 log() { printf 'wgsl-analyzer-lsp: %s\n' "$*" >&2; }
 
 # Map the host to the upstream release target triple. Echoes the triple, or an
-# empty string for platforms upstream does not publish (e.g. Intel macOS).
+# empty string for platforms upstream does not publish (e.g. FreeBSD).
 detect_target() {
   local os arch
   os="$(uname -s)"; arch="$(uname -m)"
@@ -65,6 +65,7 @@ detect_target() {
     Darwin)
       case "${arch}" in
         arm64|aarch64) printf 'aarch64-apple-darwin' ;;
+        x86_64)        printf 'x86_64-apple-darwin' ;;
       esac ;;
   esac
 }

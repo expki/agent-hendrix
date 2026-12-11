@@ -20,7 +20,7 @@ if ! command -v cargo >/dev/null 2>&1; then
 fi
 
 echo "Building wgsl-analyzer (release) from ${ANALYZER} ..." >&2
-echo "Note: the submodule requires Rust >= 1.96 (edition 2024). If the build" >&2
+echo "Note: the submodule requires Rust >= 1.100 (edition 2024). If the build" >&2
 echo "fails on manifest parsing, run: rustup update stable" >&2
 
 cd "${ANALYZER}"
