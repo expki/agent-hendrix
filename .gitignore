@@ -1,1 +1,4 @@
 .omc/
+.superpowers/
+docs/
+firefox-bridge/node_modules/

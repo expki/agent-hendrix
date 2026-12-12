@@ -13,6 +13,12 @@
       "source": "./webgpu-lsp",
       "description": "WGSL & WESL language server for Claude Code.",
       "category": "development"
+    },
+    {
+      "name": "firefox-bridge",
+      "source": "./firefox-bridge",
+      "description": "Drive Windows Firefox (with WebGPU) from WSL: full browser control plus game input.",
+      "category": "development"
     }
   ]
 }

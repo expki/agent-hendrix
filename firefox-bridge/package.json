@@ -1,0 +1,12 @@
+{
+  "name": "firefox-bridge",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "smoke": "bun scripts/smoke.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5"
+  }
+}
